@@ -17,7 +17,7 @@ Our main goal is to create tiny graphic engine, which can be used to create a sm
   * 1.3  - replace of marshal namespace entities with more awesome serialization system, which allows relationships between entities, querying by some parameters, object schemas, allowing constraints on data.
   * 1.4  - support for new serialization system in IFaceEditor.
   * 1.5(current)  - support for animations.
-  * 1.5.1 - reserved for fixes of bugs and small improvements.
+  * 1.5.1 - reserved for bugfixes and small improvements.
 
 ## Supported platforms
 
