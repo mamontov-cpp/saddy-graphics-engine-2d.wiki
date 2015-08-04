@@ -3,18 +3,16 @@
 ## Our Goals
 
 Our main goal is to create tiny graphic engine, which can be used to create a small native 2D games.
-  * We want to provide a simple engine, which can be built with NO external dependencies at all. That's right. You don't need to download and build anything to build a source of main page
+  * We want to provide a simple engine, which can be built with NO external dependencies at all, so the core project can be built without installing any libraries, except for those, required by OpenGL.
   * We do, however, use a 3rdparty libraries, like tpunit++ or format, but they are either linked statically, or moved to plugins.
-  * We want to provide an easy-to-use toolchain to satisfy simple most basic needs for  creating a simple game.
-  * We rely on established and well-known technologies, such as OpenGL, MSVC or GCC.
-  * This is project done for fun and powered by it.   
+  * We want to provide an easy-to-use toolchain to satisfy most basic needs for creating a simple game.
 
 ## Roadmap
 
   * 1.0 - main engine structure
   * 1.1 - massive refactoring of all engine, new more simple structure introduced
-  * 1.2  - replace of sad::FontManager and sad::TextureManager with sad::resource::Tree, allowing built-in reloading of assets and custom implementation of own assets. Full JSON support in core.
-  * 1.3  - replace of marshal namespace entities with more awesome serialization system, which allows relationships between entities, querying by some parameters, object schemas, allowing constraints on data.
+  * 1.2  - replacing sad::FontManager and sad::TextureManager with sad::resource::Tree, allowing built-in reloading of assets and custom implementation of own assets. Full JSON support in core.
+  * 1.3  - replacing marshal namespace entities with more awesome serialization system, which allows relationships between entities, querying by some parameters, object schemas, allowing constraints on data.
   * 1.4  - support for new serialization system in IFaceEditor.
   * 1.5(current)  - support for animations.
   * 1.5.1 - reserved for bugfixes and small improvements.
@@ -25,9 +23,7 @@ Currently, we support a following platforms.
 
   * Windows, using Microsoft Visual C++ 2010 (x86, x64)
   * Windows, using MinGW (x86/x64)
-  * Ubuntu (x86/x64)
-  * OpenSUSE (x86/x64)
-  * ArchLinux (x86 only)  
+  * Linux, using makefiles
 
 However, we cannot provide binary builds for all of those platforms, only guarantee, that built source will work.
 
