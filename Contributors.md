@@ -1,5 +1,3 @@
-## Developers
-
   * Mamontov Dmitry - leader and current maintainer of project.
   * Alexander Sokolov - programmed core engine
   * Andrey Ryaskov -  programmed windows gui wrapper.
