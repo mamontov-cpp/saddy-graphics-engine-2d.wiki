@@ -6,9 +6,9 @@ Our main goal is to create small graphics engine, which can be used to create a 
 
 First, you need to build main library, which is stored in main folder. After building library, you can build freetype plugin, or build game example or physics engine stress demo. After building freetype plugin, you can build IFaceEditor (plugins/ifaceed folder) or multithreading example (examples/multithreading folder). See [build instructions](https://github.com/mamontov-cpp/saddy-graphics-engine-2d/wiki/Build-instructions) for details
 
-**NOTE 1** You should check  that your current working directory in debug is ..\..\bin, when running examples and IFaceEditor from MSVC,
+**NOTE 1** You should check  that your current working directory in debug is ..\\..\bin, when running examples and IFaceEditor from MSVC,
 
-**NOTE 2** There was some kind of issue with Ruby 2.0 and DevIL gem, required by atlasgen. You can try copy an OpenIL DLLs into atlasgen folder or install Ruby 1.9 and install gem for this version, making things work. Also, for Ruby 2.0 you could check our fork of DevIL gem: https://github.com/ahiddenseeker/devil . Also, you could use Qt version, located in plugins/atlasgenc.
+**NOTE 2** There was some kind of issue with Ruby 2.0 and DevIL gem, required by atlasgen. You can try copy an OpenIL DLLs into atlasgen folder or install Ruby 1.9 and install gem for this version, making things work. Also, for Ruby 2.0 you could check our [fork](https://github.com/mamontov-cpp/devil) of DevIL gem. Also, you could use Qt version, located in plugins/atlasgenc.
 
 ## Saddy toolchain
 
