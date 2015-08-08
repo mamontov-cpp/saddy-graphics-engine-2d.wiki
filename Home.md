@@ -35,7 +35,7 @@ Saddy toolchain consists of few small utilities
 
 ## Examples
 
-Saddy has three working examples
+Saddy has three working examples located in "examples" folder of source tree
 
 ![Game Example (screenshot 1)](http://s4.postimg.org/yk1zz3mu5/screen1.png)   ![Game Example (screnshot 2)](http://s9.postimg.org/ypqdxqpan/screen2.png)
   * sad::Game - a simple shooting game
