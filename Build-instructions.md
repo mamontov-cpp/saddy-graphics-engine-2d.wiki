@@ -46,11 +46,11 @@ Also it has a tool for creating texture atlases. See atlasgen (for Ruby as backe
 
 It is required to have GNU expand tool reachable and add following lines for development
 
->[filter "spabs"]
->    clean = expand--initial -t 4
->    smudge = expand --initial -t 4
->    required
->[merge]
->    renormalize = true
+    [filter "spabs"]
+        clean = expand--initial -t 4
+        smudge = expand --initial -t 4
+        required
+    [merge]
+        renormalize = true
 
 to make sure, that all tabs will be converted to spaces in repository. Also, you could rename "expand" to "expand-gnu" in Windows to solve potential conflict with local Windows utility.
