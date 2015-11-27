@@ -3,7 +3,7 @@
 Currently, there are three ways to compile Saddy:
 
 * On Windows, using Microsoft Visual C++ 2010
-* On Windows, using MinGW
+* On Windows, using MinGW-w64
 * On Linux, using GCC
 
 # Prerequisites
