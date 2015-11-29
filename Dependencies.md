@@ -7,6 +7,7 @@ You don't have to install those libraries separately to compile engine.
 * [GLext](http://sourceforge.net/projects/glextwin32/) - used in core
 * [picojson](https://github.com/kazuho/picojson), exact version taken from [here](https://code.google.com/p/tmlib-cpp/source/browse/trunk/samples/picojson-sample/picojson.h) - used in core
 * [ttmath](http://www.ttmath.org/) - used in core
+* [boost](http://www.boost.org/) - used in core (current version is 1.59.0)
 * Some part of [SDL](https://www.libsdl.org/) code, related to message boxes was used.
 
 ## Embedded in plugins
