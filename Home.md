@@ -8,7 +8,7 @@ First, you need to build main library, which is stored in main folder. After bui
 
 **NOTE 1** You should check  that your current working directory in debug is ..\\..\bin, when running examples and IFaceEditor from MSVC,
 
-**NOTE 2** There was some kind of issue with Ruby 2.0 and DevIL gem, required by atlasgen. You can try copy an OpenIL DLLs into atlasgen folder or install Ruby 1.9 and install gem for this version, making things work. Also, for Ruby 2.0 you could check our [fork](https://github.com/mamontov-cpp/devil) of DevIL gem. Also, you could use Qt version, located in plugins/atlasgenc.
+**NOTE 2 (up to v1.5.3)** There was some kind of issue with Ruby 2.0 and DevIL gem, required by atlasgen. You can try copy an OpenIL DLLs into atlasgen folder or install Ruby 1.9 and install gem for this version, making things work. Also, for Ruby 2.0 you could check our [fork](https://github.com/mamontov-cpp/devil) of DevIL gem. Also, you could use Qt version, located in plugins/atlasgenc.
 
 ## Saddy toolchain
 
@@ -17,7 +17,7 @@ Saddy toolchain consists of few small utilities
   * saddy - is the main engine core and has no requirements to be built.
   * saddy-freetype - is the binding of freetype fonts to saddy. Requires _freetype_.
   * exporter - a tool for exporting standard fonts into fonts with textures, which can be used with Saddy. 
-  * atlasgen - a tool for creating texture atlases for saddy, from an xml configs and few smaller images.Requires _Ruby_ and _DevIL gem_ (or Qt).
+  * atlasgen - a tool for creating texture atlases for saddy, from an xml configs and few smaller images.Requires _Ruby_ and _DevIL gem_ (Ruby version, which is preseneted to 1.5.3 or Qt for C++ version).
   * ifaceed - a simple Qt-based editor for screens of a game. 
 
 ## Examples
