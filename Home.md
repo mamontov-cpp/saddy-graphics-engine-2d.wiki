@@ -17,7 +17,7 @@ Saddy toolchain consists of few small utilities
   * saddy - is the main engine core and has no requirements to be built.
   * saddy-freetype - is the binding of freetype fonts to saddy. Requires _freetype_.
   * exporter - a tool for exporting standard fonts into fonts with textures, which can be used with Saddy. 
-  * atlasgen - a tool for creating texture atlases for saddy, from an xml configs and few smaller images.Requires _Ruby_ and _DevIL gem_ (Ruby version, which is preseneted to 1.5.3 or Qt for C++ version).
+  * atlasgen - a tool for creating texture atlases for saddy, from an xml configs and few smaller images.Requires _Qt_ (Ruby version, which is preseneted to 1.5.3 required DevIL gem or Qt for C++ version).
   * ifaceed - a simple Qt-based editor for screens of a game. 
 
 ## Examples
