@@ -20,6 +20,6 @@ You don't have to install those libraries separately to compile related plugins.
 
 * [Freetype](http://www.freetype.org/) - required for freetype plugin
 * [Ruby](https://www.ruby-lang.org/ru/) - required for some preprocessing and tools, like Ruby version of atlasgen
-* [DevIL gem](https://github.com/banister/devil) - required for Ruby version of atlasgen. Use [this](https://github.com/mamontov-cpp/devil) version if first does not work
+* Up to **1.5.3** [DevIL gem](https://github.com/banister/devil) - required for Ruby version of atlasgen. Use [this](https://github.com/mamontov-cpp/devil) version if first does not work
 * [Qt](http://www.qt.io/) - required for Qt version of atlasgen, exporter, ifaceed
 * [irrKlang](http://www.ambiera.com/irrklang/) - required for irrKlang plugin
