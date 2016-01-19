@@ -15,6 +15,7 @@ You don't have to install those libraries separately to compile engine.
 You don't have to install those libraries separately to compile related plugins.
 
 * [duktape](https://github.com/svaarala/duktape) - embedded as plugin.
+* [framepacker](https://github.com/paladin-t/framepacker) - embedded in atlasgen.
 
 ## Required for tools/libraries
 
