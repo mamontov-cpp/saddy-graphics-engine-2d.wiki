@@ -24,3 +24,4 @@ You don't have to install those libraries separately to compile related plugins.
 * Up to **1.5.3** [DevIL gem](https://github.com/banister/devil) - required for Ruby version of atlasgen. Use [this](https://github.com/mamontov-cpp/devil) version if first does not work
 * [Qt](http://www.qt.io/) - required for Qt version of atlasgen, exporter, ifaceed
 * [irrKlang](http://www.ambiera.com/irrklang/) - required for irrKlang plugin
+* [cmake](https://cmake.org/) - required for building with GCC
