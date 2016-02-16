@@ -24,9 +24,9 @@ Saddy toolchain consists of few small utilities
 
 Saddy has three working examples located in "examples" folder of source tree
 
-![Game Example (screenshot 1)](http://s4.postimg.org/yk1zz3mu5/screen1.png)   ![Game Example (screnshot 2)](http://s9.postimg.org/ypqdxqpan/screen2.png)
-  * sad::Game - a simple shooting game
 
-![Physics (screenshot 1)](http://s27.postimg.org/44xxl1yeb/screen3.png) ![Physics  (screenshot 2)](http://s15.postimg.org/4u7mh2e8b/screen4.png)
+  * sad::Game - a simple shooting game
+![Game Example (screenshot 1)](http://s4.postimg.org/yk1zz3mu5/screen1.png)   ![Game Example (screnshot 2)](http://s9.postimg.org/ypqdxqpan/screen2.png)
   * stress-physics - a small demo to tests built-in physics engine.
+![Physics (screenshot 1)](http://s27.postimg.org/44xxl1yeb/screen3.png) ![Physics  (screenshot 2)](http://s15.postimg.org/4u7mh2e8b/screen4.png)
   * multithreading - demonstrates basic multithreading capabilities for engine. A basic graphic capabilities is also demonstrated.
