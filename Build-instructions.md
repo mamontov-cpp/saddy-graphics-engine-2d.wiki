@@ -12,7 +12,7 @@ If you want to use atlasgen tool (Ruby version), make sure that Ruby installed w
 
 If you want to compile atlsasgen, exporter or ifaceed make sure, that Qt is installed and configured. To build ifaceed in Ubuntu, using Qt5, please install qtscript5-dev (besides having Qt5 installed of course).
 
-If you want to compile all or freetype plugin, make sure that FREETYPE_INCLUDE and FREETYPE_LIB is set to corresponsing locations on Windows. Please configure FREETYPE_INCLUDE and FREETYPE_LIB paths to point to include and library files for Freetype library. An example for FREETYPE_INCLUDE path: C:\Program Files\GnuWin32\include\freetype2
+If you want to compile all or freetype plugin, make sure that FREETYPE_INCLUDE and FREETYPE_LIB is set to corresponsing locations on Windows (since 1.6.0 use FREETYPE_DIR to specify, where Freetype is located). Please configure FREETYPE_INCLUDE and FREETYPE_LIB paths to point to include and library files for Freetype library. An example for FREETYPE_INCLUDE path: C:\Program Files\GnuWin32\include\freetype2
 
 Make sure, that your freetype include folder contains ft2build.h file, ftconfig.h at the top. If not - copy them from inner subfolders, where freetype is installed.
 
