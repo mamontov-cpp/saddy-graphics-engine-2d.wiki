@@ -6,3 +6,5 @@
   * 1.5  - support for animations.
   * 1.5.1(current) - reserved for bugfixes and small improvements.
   * 1.5.2  - reserved for bugfixes.
+  * 1.6.0 - CMake support, support for easing in animations, layouts.
+  * 1.6.1 - support for formatting in labels.
