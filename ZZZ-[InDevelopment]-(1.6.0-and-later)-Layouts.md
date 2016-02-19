@@ -7,15 +7,12 @@ Layouts is a mechanism in Saddy 1.6.0, that allows to orghanize objects in recta
 ## Properties of layout cell
 
 * width - a desired width of cell (may be automatic, set in pixels, set in percents to grid width. Default: auto)
-* min_width - a desired minimal width of cell (may be automatic, set in pixels, set in percents to grid width. Default: auto)
-* max_width -a desired maximal width of cell (may be automatic, set in pixels, set in percents to grid width. Default: auto)
 * height - a desired height of cell (may be automatic, set in pixels, set in percents to grid height. Default: auto)
-* min_height - a desired minimal height of cell (may be automatic, set in pixels, set in percents to grid height. Default: auto)
-* max_height - a desired maximal height of cell (may be automatic, set in pixels, set in percents to grid height. Default: auto)
 * rowspan - amount of rows, occupied by cell
 * colspan - amount of columns, occupied by cell
 * vertical_align - a vertical align for a cell (top, middle, bottom)
 * horizonal_align - a horizontal align for a cell (left, middle, right)
+* stack_type  - how objects are stacked in cell, horizontally or vertically
 * list - a list of child objects (those could be a common objects or layouts)
 * grid - a link to a parent grid (will not be serialized).
 
