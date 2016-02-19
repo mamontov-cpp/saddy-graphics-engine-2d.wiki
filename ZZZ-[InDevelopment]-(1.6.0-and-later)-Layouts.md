@@ -21,4 +21,4 @@ Layouts is a mechanism in Saddy 1.6.0, that allows to orghanize objects in recta
 * area -  a rectangle, which contains a grid
 * rows, columns  - amount of rows and columns
 * list - a list of cells
-* positions - a links to positions of cells.
+* map - a hash map from rows and columns to positions of cells in list.
