@@ -12,7 +12,7 @@ Layouts is a mechanism in Saddy 1.6.0, that allows to orghanize objects in recta
 * colspan - amount of columns, occupied by cell
 * vertical_align - a vertical align for a cell (top, middle, bottom)
 * horizonal_align - a horizontal align for a cell (left, middle, right)
-* stack_type  - how objects are stacked in cell, horizontally or vertically
+* stacking_type  - how objects are stacked in cell, horizontally or vertically
 * list - a list of child objects (those could be a common objects or layouts)
 * grid - a link to a parent grid (will not be serialized).
 
