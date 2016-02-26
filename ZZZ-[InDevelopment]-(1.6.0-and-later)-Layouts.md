@@ -14,11 +14,19 @@ Layouts is a mechanism in Saddy 1.6.0, that allows to orghanize objects in recta
 * horizonal_align - a horizontal align for a cell (left, middle, right)
 * stacking_type  - how objects are stacked in cell, horizontally or vertically
 * list - a list of child objects (those could be a common objects or layouts)
-* grid - a link to a parent grid (will not be serialized).
+* padding_top - a top padding
+* padding_bottom - a bottom padding
+* padding_left - a left padding
+* padding_right - a right padding
+* grid - a link to a parent grid (will not be serialized)
 
 ## Properties of grid layout
 
 * area -  a rectangle, which contains a grid
 * rows, columns  - amount of rows and columns
 * list - a list of cells
-* map - a hash map from rows and columns to positions of cells in list.
+* map - a hash map from rows and columns to positions of cells in list
+* padding_top - a top padding
+* padding_bottom - a bottom padding
+* padding_left - a left padding
+* padding_right - a right padding
