@@ -9,7 +9,7 @@ Layouts is a mechanism in Saddy 1.6.0, that allows to orghanize objects in recta
 * width - a desired width of cell (may be automatic, set in pixels, set in percents to grid width. Default: auto)
 * height - a desired height of cell (may be automatic, set in pixels, set in percents to grid height. Default: auto)
 * verticalAlignment - a vertical align for a cell (top, middle, bottom)
-* horizonalAlignment - a horizontal align for a cell (left, middle, right)
+* horizontalAlignment - a horizontal align for a cell (left, middle, right)
 * stackingType  - how objects are stacked in cell, horizontally or vertically
 * paddingTop - a top padding
 * paddingBottom - a bottom padding
