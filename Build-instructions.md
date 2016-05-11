@@ -44,10 +44,10 @@ Also it has a tool for creating texture atlases. See atlasgen (for Ruby as backe
 
 # Modifying sources
 
-It is required to have GNU expand tool reachable and add following lines for development
+It is required to have GNU expand tool reachable. When modifying sources. please add following lines for development to your .git/config:
 
     [filter "spabs"]
-        clean = expand--initial -t 4
+        clean = expand --initial -t 4
         smudge = expand --initial -t 4
         required
     [merge]
