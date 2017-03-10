@@ -6,6 +6,16 @@ Currently, there are three ways to compile Saddy:
 * On Windows, using MinGW-w64 5.2.0+
 * On Linux, using GCC
 
+# Cloning
+
+To clone, please run
+
+> git clone https://github.com/mamontov-cpp/saddy-graphics-engine-2d.git
+> cd saddy-graphics-engine-2d
+> git submodule init
+> git submodule update
+> git submodule status
+
 # Prerequisites
 
 If you want to use atlasgen tool (Ruby version), make sure that Ruby installed with devil and json gem.
@@ -22,9 +32,10 @@ If you want to compile all or irrklang plugin, make sure, that IRRKLANG_ROOT is 
 
 For MSVC, run Qt command prompt, used  to run with MSVC, change folder to where Saddy is located and type ```build-all-msvc.bat Debug``` for debug build, or ```build-all-msvc.bat Release``` for release build.
 
-For MinGW, run Qt command prompt, used  to run with MinGW, change folder to where Saddy is located and type ```build-all-mingw.bat Debug``` for debug build, or ```build-all-mingw.bat Release``` for release build.
+For MinGW, run Qt command prompt, used  to run with MinGW, change folder to where Saddy is located and type ```build-all-mingw.bat Debug``` for debug build, or ```build-all-mingw.bat Release``` for release build. Note, that you must install CMake and it must be accessible from shell to compile.
 
-For Linux, using GCC, change folder to where Saddy is located in terminal and type ```build-all-linux-gcc.sh Debug``` for debug build, or ```build-all-linux-gcc.sh Release``` for release build.
+For Linux, using GCC, change folder to where Saddy is located in terminal and type ```build-all-linux-gcc.sh Debug``` for debug build, or ```build-all-linux-gcc.sh Release``` for release build. Note, that you must install CMake and it must be accessible from shell to compile.
+
 
 # Building separate subprojects
 
