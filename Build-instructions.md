@@ -10,11 +10,13 @@ Currently, there are three ways to compile Saddy:
 
 To clone, please run
 
-> git clone https://github.com/mamontov-cpp/saddy-graphics-engine-2d.git
-> cd saddy-graphics-engine-2d
-> git submodule init
-> git submodule update
-> git submodule status
+```
+git clone https://github.com/mamontov-cpp/saddy-graphics-engine-2d.git
+cd saddy-graphics-engine-2d
+git submodule init
+git submodule update
+git submodule status
+```
 
 # Prerequisites
 
