@@ -8,7 +8,7 @@ Currently, there are three ways to compile Saddy:
 
 # Cloning
 
-To clone, please run
+To get source files and be ready to compile, please run
 
 ```
 git clone https://github.com/mamontov-cpp/saddy-graphics-engine-2d.git
