@@ -26,7 +26,9 @@ Saddy has three working examples located in "examples" folder of source tree
 
 
   * sad::Game - a simple single-screen shooting game with fixed camera, similar to Asteroids.
-![Game Example (screenshot 1)](http://s4.postimg.org/yk1zz3mu5/screen1.png)   ![Game Example (screnshot 2)](http://s9.postimg.org/ypqdxqpan/screen2.png)
+![Game Example (screenshot 1)](http://s4.postimg.cc/yk1zz3mu5/screen1.png)   ![Game Example (screnshot 2)](http://s9.postimg.cc/ypqdxqpan/screen2.png)
   * stress-physics - a small demo to tests built-in physics engine.
-![Physics (screenshot 1)](http://s27.postimg.org/44xxl1yeb/screen3.png) ![Physics  (screenshot 2)](http://s15.postimg.org/4u7mh2e8b/screen4.png)
+![Physics (screenshot 1)](http://s27.postimg.cc/44xxl1yeb/screen3.png) ![Physics  (screenshot 2)](http://s15.postimg.cc/4u7mh2e8b/screen4.png)
   * multithreading - demonstrates basic multithreading capabilities for engine. A basic graphic capabilities is also demonstrated.
+![screen 1](https://i.postimg.cc/cJPRx7RD/sc1.png)
+![screen 2](https://i.postimg.cc/BbpPK2Ff/sc2.png)
