@@ -183,3 +183,89 @@ void main()
     color = _gl_Color;
 }
 ```
+
+### Shaders for labels and rendering text
+
+Vertex program:
+
+```
+#version 300 es
+layout(location = 0) in vec2 position;
+layout(location = 1) in vec2 vertTexCoord;
+layout (std140) uniform _SGLCameraInfo
+{
+	mat4 _sglModelViewMatrix;
+	mat4 _sglProjectionMatrix;
+};
+out vec2 fragTexCoord;
+out vec4 fragColorData;
+uniform vec2 center;
+uniform float angle;
+uniform vec4 _gl_Color;
+
+void main()
+{
+    fragTexCoord = vertTexCoord;
+    fragColorData = _gl_Color;
+    float dx = position.x;
+    float dy = position.y;
+    float x  = center.x + (dx * cos(angle) - dy * sin(angle));
+    float y  = center.y + (dx * sin(angle) + dy * cos(angle));
+    vec4 tmp = vec4(x, y, 0.0, 1.0);
+    gl_Position = (_sglProjectionMatrix * _sglModelViewMatrix) * tmp;
+}
+```
+
+Fragment program:
+
+```
+#version 300 es
+precision mediump float;
+in vec2 fragTexCoord;
+in vec4 fragColorData;
+out vec4 color;
+uniform sampler2D _defaultTexture;
+void main()
+{
+    color = texture(_defaultTexture, fragTexCoord) * fragColorData;
+}
+```
+
+### Shaders for labels and rendering lines for underlined text and strikethrough
+
+Vertex program:
+
+```
+#version 300 es
+layout(location = 0) in vec2 position;
+layout (std140) uniform _SGLCameraInfo
+{
+	mat4 _sglModelViewMatrix;
+	mat4 _sglProjectionMatrix;
+};
+uniform vec2 center;
+uniform float angle;
+
+void main()
+{
+    float dx = position.x;
+    float dy = position.y;
+    float x  = center.x + (dx * cos(angle) - dy * sin(angle));
+    float y  = center.y + (dx * sin(angle) + dy * cos(angle));
+    vec4 tmp = vec4(x, y, 0.0, 1.0);
+    gl_Position = (_sglProjectionMatrix * _sglModelViewMatrix) * tmp;
+}
+```
+
+Fragment program:
+
+```
+#version 300 es
+precision mediump float;
+uniform vec4 _gl_Color;
+out vec4 color;
+void main()
+{
+    color = _gl_Color;
+}
+```
