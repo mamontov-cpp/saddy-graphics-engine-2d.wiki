@@ -2,4 +2,34 @@
 
 Started from 1.7.1, Saddy will support shaders if OpenGL version larger than 3.0. To support them two new classes are introduced, sad::Shader, which stores shader  programs and compiles them, and sad::ShaderFunction (sad::FontShaderFunction for fonts), which is used to set uniforms and change uniform variable in shaders. sad::ShaderFunction stores a reference to sad::Shader, thus allowing to use the same shader with several functions (an having several separate states). You also can share sad::ShaderFunction between nodes.
 
+Please, note, that when creating shader you need to explicitly set it's renderer via sad::Shader::setRenderer, so it will work properly. 
+
 ## Relations between nodes and shaders.
+
+You can attach shader via setShaderFunction(sad::ShaderFunction*) to any node . However, there is only one exception to it - sad::Label and it's descendants, in which you should pass sad::FontShaderFunction* to setShaderFunction. Also, it has additional setLineShaderFunction, which defines a shader for lines, used, when rendering underlined text and strikethrough.
+
+## Requirements for shaders.
+
+Please, note that for the most shaders you need  to have block like
+```
+layout (std140) uniform _SGLCameraInfo
+{
+    mat4 _sglModelViewMatrix;
+    mat4 _sglProjectionMatrix;
+}
+```
+This  uniform parameter for UBO is used to pass modelview and projection matrices into shaders, so it can be used to transform coordinates of the points to correct coordinates.
+
+The other used uniform parameter is
+```
+uniform vec4 _gl_Color;
+```
+Which will be used to pass color of sprite/font to a shader. Use it in your vertex or fragment shader to implement correct blending.
+
+When rendering textured quads, or fonts, fragment shader should declare:
+```
+uniform sampler2D _defaultTexture;\n
+```
+to get access to bound texture.
+
+
