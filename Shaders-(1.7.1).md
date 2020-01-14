@@ -32,4 +32,8 @@ uniform sampler2D _defaultTexture;\n
 ```
 to get access to bound texture.
 
-
+For font and font lines shaders, the two following uniforms are defining center of label and angle of rotation for label to ensure, that they are properly rendered:
+```
+uniform vec2 center;
+uniform float angle;
+```
