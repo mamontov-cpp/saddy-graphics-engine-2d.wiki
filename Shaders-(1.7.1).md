@@ -110,3 +110,76 @@ void main()
     color = _gl_Color;
 }
 ```
+
+### Default shader for Sprite2D (or any other quad)
+
+*When using valid texture*:
+
+Vertex program:
+
+```
+#version 300 es
+layout(location = 0) in vec2 position;
+layout (std140) uniform _SGLCameraInfo
+{
+	mat4 _sglModelViewMatrix;
+	mat4 _sglProjectionMatrix;
+};
+in vec2 vertTexCoord;
+out vec2 fragTexCoord;
+
+void main()
+{
+    fragTexCoord = vertTexCoord;
+    vec4 tmp = vec4(position.x, position.y, 0.0, 1.0);
+    gl_Position = (_sglProjectionMatrix * _sglModelViewMatrix) * tmp;
+}
+```
+
+Fragment program:
+
+```
+#version 300 es
+precision mediump float;
+in vec2 fragTexCoord;
+out vec4 color;
+uniform sampler2D _defaultTexture;
+uniform vec4 _gl_Color;
+void main()
+{
+    color = texture(_defaultTexture, fragTexCoord) * _gl_Color;
+}
+```
+
+*Without texture*:
+
+Vertex program:
+
+```
+#version 300 es
+layout(location = 0) in vec2 position;
+layout (std140) uniform _SGLCameraInfo
+{
+	mat4 _sglModelViewMatrix;
+	mat4 _sglProjectionMatrix;
+};
+
+void main()
+{
+    vec4 tmp = vec4(position.x, position.y, 0.0, 1.0);
+    gl_Position = (_sglProjectionMatrix *_sglModelViewMatrix)  * tmp;
+}
+```
+
+Fragment program:
+
+```
+#version 300 es\n
+precision mediump float;
+uniform vec4 _gl_Color;
+out vec4 color;
+void main()
+{
+    color = _gl_Color;
+}
+```
