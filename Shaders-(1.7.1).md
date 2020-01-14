@@ -37,3 +37,45 @@ For font and font lines shaders, the two following uniforms are defining center 
 uniform vec2 center;
 uniform float angle;
 ```
+
+## Default shader implementation for reference
+
+### Default shader for Sprite3D
+
+*When using valid texture*:
+
+Vertex program:
+
+```
+#version 300 es
+layout(location = 0) in vec3 position;
+layout (std140) uniform _SGLCameraInfo
+{
+	mat4 _sglModelViewMatrix;
+	mat4 _sglProjectionMatrix;
+};
+in vec2 vertTexCoord;
+out vec2 fragTexCoord;
+
+void main()
+{
+	fragTexCoord = vertTexCoord;
+	vec4 tmp = vec4(position.x, position.y, position.z, 1.0);
+	gl_Position = (_sglProjectionMatrix * _sglModelViewMatrix) * tmp;
+}
+```
+
+Fragment program:
+
+```
+#version 300 es
+precision mediump float;
+in vec2 fragTexCoord;
+out vec4 color;
+uniform sampler2D _defaultTexture;
+uniform vec4 _gl_Color;
+void main()
+{
+    color = texture(_defaultTexture, fragTexCoord) * _gl_Color;
+}
+```
