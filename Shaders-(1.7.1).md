@@ -79,3 +79,34 @@ void main()
     color = texture(_defaultTexture, fragTexCoord) * _gl_Color;
 }
 ```
+
+*Without texture*:
+
+Vertex program:
+```
+#version 300 es
+layout(location = 0) in vec3 position;
+layout (std140) uniform _SGLCameraInfo
+{
+    mat4 _sglModelViewMatrix;
+    mat4 _sglProjectionMatrix;
+};
+
+void main()
+{
+    vec4 tmp = vec4(position.x, position.y, position.z, 1.0);
+    gl_Position = (_sglProjectionMatrix *_sglModelViewMatrix)  * tmp;
+}
+```
+
+Fragment program:
+```
+#version 300 es
+precision mediump float;
+uniform vec4 _gl_Color;
+out vec4 color;
+void main()
+{
+    color = _gl_Color;
+}
+```
